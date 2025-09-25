@@ -147,7 +147,7 @@ const DentalDashboard = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-orange-100 via-yellow-50 to-orange-200">
       {/* Header Section - Blinkit Style */}
-      <div className="bg-gradient-to-r from-orange-400 via-yellow-400 to-orange-500 text-white relative overflow-hidden">
+      <div className="bg-gradient-to-r from-[#F3B100] via-[#ffeecaa5] to-[#F3B100] text-[#ffffff] relative overflow-hidden">
         {/* Decorative elements */}
         <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-32 translate-x-32"></div>
         <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/10 rounded-full translate-y-16 -translate-x-16"></div>
@@ -171,9 +171,9 @@ const DentalDashboard = () => {
             </div>
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center">
-                <User className="w-5 h-5 text-orange-500" />
+                <User className="w-5 h-5 text-[#7A5A1F]" />
               </div>
-              <Button variant="ghost" size="icon" className="relative text-white hover:bg-white/20">
+              <Button variant="ghost" size="icon" className="relative text-[#7A5A1F] hover:bg-white/20">
                 <Bell className="w-5 h-5" />
                 <span className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full text-xs"></span>
               </Button>
