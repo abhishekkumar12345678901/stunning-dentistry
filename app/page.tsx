@@ -145,9 +145,9 @@ const DentalDashboard = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-100 via-yellow-50 to-orange-200">
+    <div className="min-h-screen bg-[#FBF6EA]">
       {/* Header Section - Blinkit Style */}
-      <div className="bg-gradient-to-r from-[#F3B100] via-[#ffeecaa5] to-[#F3B100] text-[#ffffff] relative overflow-hidden">
+      <div className="bg-gradient-to-r from-[#F3B100] via-[#ffeecaa5] to-[#F3B100] text-[#92761E] relative overflow-hidden">
         {/* Decorative elements */}
         <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-32 translate-x-32"></div>
         <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/10 rounded-full translate-y-16 -translate-x-16"></div>
@@ -156,7 +156,7 @@ const DentalDashboard = () => {
           <div className="flex justify-between items-center mb-4">
             <div className="flex items-center gap-3">
               <div className="relative">
-                <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-white font-bold text-lg border-2 border-white/30">
+                <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-[#92761E] font-bold text-lg border-2 border-white/30">
                   {doctorName.split(' ').map(n => n[0]).join('')}
                 </div>
                 <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-green-400 border-2 border-white rounded-full"></div>
@@ -225,7 +225,7 @@ const DentalDashboard = () => {
         </div>
 
         {/* Main Dashboard Cards - Blinkit Product Card Style */}
-        <div className="grid grid-cols-2 gap-4 mb-6">
+        <div className="grid grid-cols-3 gap-4 mb-6">
           {dashboardCards.map((card) => {
             const IconComponent = card.icon;
             return (
